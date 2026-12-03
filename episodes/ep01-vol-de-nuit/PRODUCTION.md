@@ -6,29 +6,30 @@ Outil visuel : **Kling** (images + vidéos).
 
 ---
 
-## 1. Script voix off (ANGLAIS, 155 mots → ~1:02 à 150 mots/min, max 1:05)
+## 1. Script voix off v2 (ANGLAIS, 175 mots → ~1:03 avec la voix « Adam – Radio Announcer »)
 
-> Voix d'homme grave, calme, très proche du micro. Les répliques entre « » sont chuchotées,
-> sauf le « Mayday » (voix de pilote, filtre radio). « … » = micro-pause (~0,4 s).
+> Voix d'homme grave, calme. Répliques entre « » chuchotées sauf le « Mayday » (filtre radio).
+> v1 (156 mots) jugée trop courte ; v2 ajoute « something feels wrong », « You start to panic », l'alarme et les nuages.
 
 1. Imagine you fall asleep on a night flight… just after takeoff.
-2. When you wake up… the cabin is dark.
+2. When you wake up… something feels wrong. The cabin is dark.
 3. No sound. No movement.
 4. Everyone wears a sleep mask. Even the little girl next to you.
 5. Your screen says: "Landing in forty-seven minutes."
 6. But outside… the plane is skimming the ocean.
 7. The speakers crackle: "Whatever happens… do not look out the windows."
-8. The lights come on. A flight attendant walks down the aisle.
-9. Flashlight. She checks every face.
-10. She stops… right next to you.
-11. She lifts your mask, and whispers: "You should never have woken up."
-12. The plane starts to shake.
-13. Oxygen masks drop. Passengers wake up screaming.
-14. "Mayday, mayday! We're losing control!"
-15. The little girl isn't scared.
-16. She takes your hand: "This isn't the first time this plane has crashed."
-17. Then she whispers: "And this time… you have to wake up."
-18. Two choices. Rip off your mask… or look out the window. What would you do?
+8. You start to panic.
+9. The lights come on. A flight attendant walks down the aisle.
+10. Flashlight. She checks every face.
+11. She stops… right next to you.
+12. She lifts your mask, and whispers: "You should never have woken up."
+13. The plane starts to shake.
+14. Oxygen masks drop. Passengers wake up screaming.
+15. An alarm. Then the pilot: "Mayday, mayday! We're losing control!"
+16. The little girl isn't scared.
+17. She takes your hand: "This isn't the first time this plane has crashed."
+18. Then, just before the clouds swallow the plane, she whispers: "And this time… you have to wake up."
+19. Two choices. Rip off your mask… or look out the window. What would you do?
 
 Étiquettes finales : **A · RIP OFF YOUR MASK** (pastille jaune, trait vers ton masque) /
 **B · LOOK OUTSIDE** (pastille bleue, trait vers le hublot).
