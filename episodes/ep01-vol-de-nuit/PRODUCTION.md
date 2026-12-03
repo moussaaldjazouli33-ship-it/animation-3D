@@ -104,6 +104,16 @@ Génère **2 à 3 variantes par plan** et garde la meilleure.
 realistic humans, human skin, detailed faces, nose, ears, hair, extra limbs, extra fingers, morphing, face distortion, melting, flicker, text, letters, subtitles, watermark, logo text, bright colorful cartoon, low quality, blurry
 ```
 
+
+### Leçons des plans test (à appliquer à tous les plans suivants)
+1. **Une seule image de référence** : celle du personnage principal du plan. La cabine se décrit dans le texte.
+2. **Décrire la tête en premier** et ne jamais écrire « girl » ou « woman » seuls :
+   « small white vinyl toy figure with a perfectly round glossy white ball head, no skin, no hair, no nose ».
+3. **Hôtesse** : ajouter « chunky vinyl toy proportions, simple rounded toy body, not a realistic woman ».
+4. **Passagers** : « passengers are vinyl toys with glossy white ball heads and navy sleep masks, no human heads ».
+5. Vérifier l'image de départ AVANT de lancer la vidéo (doublons d'objets, visage humain, masque mal placé).
+6. Audio désactivé (125 crédits au lieu de 175).
+
 ### Fiches de référence (Kling Images, 1:1)
 - **R1 – Héros** : `character turnaround sheet, front, side and back view, vinyl toy figure with a glossy white spherical head, two black dot eyes, small line mouth, charcoal grey hoodie with white drawstrings, navy blue sleep mask with two small silver crescent moons pushed up on the forehead, neutral grey background, studio lighting`
 - **R2 – Fillette (v2, avec R1 en image de référence)** : `character turnaround sheet, front, side and back view, small vinyl toy girl in exactly the same style as the reference figure: glossy white spherical head with no skin, two black dot eyes, tiny black dot freckles, small line mouth, no nose, no eyebrows, mitten hands, mustard-yellow raincoat, holding a grey plush rabbit, navy sleep mask with two small silver crescent moons pushed up on her forehead, neutral grey background, studio lighting` — négatif : `human face, skin tone, flesh, nose, eyebrows, helmet, visor, fingers`
