@@ -117,3 +117,21 @@ realistic humans, human skin, detailed faces, nose, ears, hair, extra limbs, ext
    - voyant rouge ;
    - sous-titres, étiquettes A/B et son ;
    - export 1080×1920.
+
+## 5. Voix reçue ✅ (59,1 s, aucune accélération nécessaire → vidéo finale 1:00,0)
+
+Texte vérifié par reconnaissance vocale (conforme au script) et aligné mot à mot (`montage/data/words.json`).
+
+| Plan | Temps | Plan | Temps |
+|---|---|---|---|
+| 01 | 0:00.0–0:02.7 | 10 | 0:28.0–0:30.2 |
+| 02 | 0:02.7–0:07.6 | 11 | 0:30.2–0:34.6 |
+| 03 | 0:07.6–0:12.6 | 12 | 0:34.6–0:36.7 |
+| 04 | 0:12.6–0:14.3 | 13 | 0:36.7–0:39.9 |
+| 05 | 0:14.3–0:17.0 | 14 | 0:39.9–0:43.5 |
+| 06 | 0:17.0–0:20.0 | 15 | 0:43.5–0:47.8 |
+| 07 | 0:20.0–0:22.2 | 16 | 0:47.8–0:49.9 |
+| 08 | 0:22.2–0:23.1 | 17 | 0:49.9–0:53.4 |
+| 09 | 0:23.1–0:28.0 | 18 | 0:53.4–1:00.0 |
+
+Les 4 vidéos Kling (5 s) couvrent largement leurs plans (V1 4,9 s · V2 2,1 s · V3 3,6 s · V4 2,1 s).
