@@ -1,19 +1,20 @@
-# Épisode 1 — « Vol de nuit » (1:00 – 1:05, voix d'homme, ANGLAIS)
+# Épisode 1 — « Night Flight » (1:00 – 1:05, voix d'homme, ANGLAIS, fin A/B)
 
 Univers propre à nous : compagnie **NOCTÉA**, vol **NX 0347**. Personnages originaux
-(voir §3) — on garde le *style* du skill, pas les personnages des vidéos d'inspiration.
+(voir §3) : on garde le *style* du skill, pas les personnages des vidéos d'inspiration.
+Outil visuel : **Kling** (images + vidéos).
 
 ---
 
-## 1. Script voix off — ANGLAIS (≈ 150 mots → 1:00–1:03 avec les pauses)
+## 1. Script voix off (ANGLAIS, 155 mots → ~1:02 à 150 mots/min, max 1:05)
 
-> Ton : voix d'homme grave, calme, très proche du micro. Les répliques entre « » sont chuchotées
-> (sauf le « Mayday » du pilote, filtre radio). « … » = micro-pause (~0,4 s).
+> Voix d'homme grave, calme, très proche du micro. Les répliques entre « » sont chuchotées,
+> sauf le « Mayday » (voix de pilote, filtre radio). « … » = micro-pause (~0,4 s).
 
 1. Imagine you fall asleep on a night flight… just after takeoff.
 2. When you wake up… the cabin is dark.
 3. No sound. No movement.
-4. Every passenger is wearing a sleep mask. Even the little girl next to you.
+4. Everyone wears a sleep mask. Even the little girl next to you.
 5. Your screen says: "Landing in forty-seven minutes."
 6. But outside… the plane is skimming the ocean.
 7. The speakers crackle: "Whatever happens… do not look out the windows."
@@ -23,97 +24,123 @@ Univers propre à nous : compagnie **NOCTÉA**, vol **NX 0347**. Personnages ori
 11. She lifts your mask, and whispers: "You should never have woken up."
 12. The plane starts to shake.
 13. Oxygen masks drop. Passengers wake up screaming.
-14. An alarm. "Mayday, mayday! We're losing control!"
+14. "Mayday, mayday! We're losing control!"
 15. The little girl isn't scared.
 16. She takes your hand: "This isn't the first time this plane has crashed."
-17. Then, just before the clouds swallow you: "And this time… you have to wake up."
-
-**Option fin interactive (+ ~4 s)** — le ressort du format pour faire commenter :
+17. Then she whispers: "And this time… you have to wake up."
 18. Two choices. Rip off your mask… or look out the window. What would you do?
-   → étiquettes **A · RIP OFF YOUR MASK** / **B · LOOK OUTSIDE**.
-   Si on la garde, raccourcir la 17 en « Then she whispers: "And this time… you have to wake up." » pour rester ≤ 1:05.
+
+Étiquettes finales : **A · RIP OFF YOUR MASK** (pastille jaune, trait vers ton masque) /
+**B · LOOK OUTSIDE** (pastille bleue, trait vers le hublot).
 
 ---
 
-## 2. Découpage (18 plans, ~3,4 s en moyenne)
+## 2. Découpage (19 plans)
 
 | # | Temps | Cartons (2–3 mots, MAJUSCULES) | Plan | Son |
 |---|---|---|---|---|
-| 01 | 0:00–0:04 | IMAGINE YOU / FALL ASLEEP / ON A NIGHT / FLIGHT… | Gros plan héros endormi contre le hublot, masque relevé sur le front, travelling avant lent | Drone cabine + ronron réacteurs |
-| 02 | 0:04–0:07 | WHEN YOU / WAKE UP… / THE CABIN / IS DARK. | Plan symétrique de l'allée, balisage au sol allumé, cabine noire | Le ronron s'éteint d'un coup |
+| 01 | 0:00–0:04 | IMAGINE YOU / FALL ASLEEP / ON A NIGHT / FLIGHT… | Gros plan héros endormi contre le hublot, travelling avant lent | Drone cabine + ronron réacteurs |
+| 02 | 0:04–0:07 | WHEN YOU / WAKE UP… / THE CABIN / IS DARK. | Allée symétrique, balisage au sol, cabine noire | Le ronron s'éteint d'un coup |
 | 03 | 0:07–0:09 | NO SOUND. / NO MOVEMENT. | Rangées de têtes blanches immobiles, toutes masquées | Silence + drone grave |
-| 04 | 0:09–0:13 | EVERY PASSENGER / IS WEARING / A SLEEP MASK. / EVEN THE / LITTLE GIRL / NEXT TO YOU. | Panoramique lent → la fillette à capuche jaune, masque sur les yeux, peluche lapin | Tic d'horloge discret |
-| 05 | 0:13–0:16 | YOUR SCREEN SAYS: / LANDING IN / 47 MINUTES. | Macro écran de siège bleu : « LANDING IN 0:47 », avion figé sur la carte | Bip doux |
-| 06 | 0:16–0:19 | BUT OUTSIDE… / THE PLANE IS / SKIMMING THE OCEAN. | Hublot, vagues noires à quelques mètres sous l'aile | Souffle de vent |
-| 07 | 0:19–0:23 | THE SPEAKERS CRACKLE: / WHATEVER HAPPENS… / DO NOT LOOK / OUT THE WINDOWS. | Gros plan haut-parleur au plafond, lumière qui grésille | Voix radio grésillante |
-| 08 | 0:23–0:26 | THE LIGHTS / COME ON. | Bandeaux de plafond qui s'allument un par un vers la caméra | Clac-clac-clac + boom |
-| 09 | 0:26–0:29 | A FLIGHT ATTENDANT / WALKS DOWN / THE AISLE. | L'hôtesse au fond de l'allée, fente lumineuse à la place des yeux | Pas feutrés |
-| 10 | 0:29–0:32 | FLASHLIGHT. / SHE CHECKS / EVERY FACE. | Le faisceau balaie les masques, rangée par rangée | Clic de lampe |
-| 11 | 0:32–0:34 | SHE STOPS… / RIGHT NEXT / TO YOU. | Contre-plongée POV : l'hôtesse penchée, lampe dans l'objectif | Silence 0,5 s |
-| 12 | 0:34–0:39 | SHE LIFTS / YOUR MASK… / YOU SHOULD NEVER / HAVE WOKEN UP. | Macro : doigt ganté qui soulève le masque, puis plein écran lumière | Chuchotement très proche |
-| 13 | 0:39–0:41 | THE PLANE / STARTS TO SHAKE. | Caméra qui secoue, coffres à bagages qui s'ouvrent | Grondement, tôle |
-| 14 | 0:41–0:44 | OXYGEN MASKS DROP. / PASSENGERS WAKE UP / SCREAMING. | Masques jaunes qui tombent, passagers qui se redressent | Cris étouffés |
-| 15 | 0:44–0:47 | AN ALARM. / MAYDAY, MAYDAY! / WE'RE LOSING CONTROL! | Voyants rouges, cabine en lumière d'alarme | Alarme + voix pilote radio |
-| 16 | 0:47–0:50 | THE LITTLE GIRL / ISN'T SCARED. | Gros plan fillette, calme au milieu du chaos, masque toujours sur les yeux | Le chaos s'étouffe (passe-bas) |
-| 17 | 0:50–0:55 | SHE TAKES / YOUR HAND… / THIS ISN'T / THE FIRST TIME / THIS PLANE / HAS CRASHED. | Macro : sa petite main prend la tienne | Battement cardiaque |
-| 18 | 0:55–1:02 | JUST BEFORE / THE CLOUDS / SWALLOW YOU… / AND THIS TIME… / YOU HAVE TO / WAKE UP. | Elle retire son masque : grands yeux ouverts vers toi → l'avion plonge dans les nuages → noir | Montée + coupure sèche |
-| (19) | 1:02–1:05 | TWO CHOICES. / WHAT WOULD / YOU DO? | Option : plan large héros + étiquettes A/B | Note tenue |
+| 04 | 0:09–0:13 | EVERYONE WEARS / A SLEEP MASK. / EVEN THE / LITTLE GIRL / NEXT TO YOU. | Panoramique → la fillette à capuche jaune, masque, peluche lapin | Tic d'horloge |
+| 05 | 0:13–0:16 | YOUR SCREEN SAYS: / LANDING IN / 47 MINUTES. | Macro écran de siège (texte « LANDING IN 0:47 » incrusté au montage) | Bip doux |
+| 06 | 0:16–0:19 | BUT OUTSIDE… / THE PLANE IS / SKIMMING THE OCEAN. | Hublot, vagues noires juste sous l'aile | Vent |
+| 07 | 0:19–0:23 | THE SPEAKERS CRACKLE: / WHATEVER HAPPENS… / DO NOT LOOK / OUT THE WINDOWS. | Haut-parleur au plafond, lumière qui grésille | Voix radio grésillante |
+| 08 | 0:23–0:25 | THE LIGHTS / COME ON. | Bandeaux de plafond qui s'allument un par un | Clac-clac-clac + boom |
+| 09 | 0:25–0:28 | A FLIGHT ATTENDANT / WALKS DOWN / THE AISLE. | L'hôtesse au fond de l'allée, fente lumineuse | Pas feutrés |
+| 10 | 0:28–0:31 | FLASHLIGHT. / SHE CHECKS / EVERY FACE. | Faisceau qui balaie les masques | Clic de lampe |
+| 11 | 0:31–0:33 | SHE STOPS… / RIGHT NEXT / TO YOU. | Contre-plongée POV, hôtesse penchée, lampe dans l'objectif | Silence 0,5 s |
+| 12 | 0:33–0:38 | SHE LIFTS / YOUR MASK… / YOU SHOULD NEVER / HAVE WOKEN UP. | Macro doigt ganté qui soulève le masque → plein écran lumière | Chuchotement très proche |
+| 13 | 0:38–0:40 | THE PLANE / STARTS TO SHAKE. | Cabine qui secoue, coffres qui s'ouvrent | Grondement, tôle |
+| 14 | 0:40–0:43 | OXYGEN MASKS DROP. / PASSENGERS WAKE UP / SCREAMING. | Masques jaunes qui tombent, passagers paniqués | Cris étouffés |
+| 15 | 0:43–0:45 | MAYDAY, MAYDAY! / WE'RE LOSING / CONTROL! | Cabine en lumière d'alarme rouge | Alarme + pilote radio |
+| 16 | 0:45–0:48 | THE LITTLE GIRL / ISN'T SCARED. | Gros plan fillette calme dans le chaos | Le chaos s'étouffe |
+| 17 | 0:48–0:53 | SHE TAKES / YOUR HAND… / THIS ISN'T / THE FIRST TIME / THIS PLANE / HAS CRASHED. | Macro : sa petite main prend la tienne | Battement cardiaque |
+| 18 | 0:53–0:57 | AND THIS TIME… / YOU HAVE TO / WAKE UP. | Elle relève son masque : grands yeux ouverts vers toi | Montée puis coupure sèche |
+| 19 | 0:57–1:04 | TWO CHOICES. / RIP OFF / YOUR MASK… / OR LOOK / OUT THE WINDOW. / WHAT WOULD / YOU DO? | Plan large : toi (masque), la fillette, le hublot → étiquettes A/B | Note tenue, drone |
 
 ---
 
-## 3. Fiches personnages (à générer EN PREMIER, pour la cohérence)
+## 3. Fiches personnages (à générer EN PREMIER)
 
 - **Toi (héros)** : figurine vinyle, tête sphérique blanche brillante, yeux = deux points noirs,
   bouche = trait ; sweat à capuche gris anthracite à cordons blancs ; masque de sommeil bleu nuit
   avec un croissant de lune argenté (logo NOCTÉA).
-- **La petite fille** : plus petite, ciré à capuche **jaune moutarde**, quelques taches de rousseur
-  en points, peluche lapin gris, même masque NOCTÉA.
+- **La petite fille** : plus petite, ciré à capuche **jaune moutarde**, taches de rousseur en
+  points, peluche lapin gris, même masque.
 - **L'hôtesse** : grande et fine, tête sphérique **noire mate**, à la place des yeux une **fente
-  horizontale lumineuse blanc froid** (pas de bouche), uniforme bordeaux, foulard argent, gants blancs.
+  horizontale lumineuse blanc froid**, pas de bouche ; uniforme bordeaux, foulard argent, gants blancs.
 - **Décor** : cabine d'avion monocouloir, sièges bleu nuit à liseré argent, bandeaux LED froids,
   balisage au sol, écrans de siège bleus.
 
 ---
 
-## 4. Prompts visuels (en anglais : les outils IA les comprennent mieux)
+## 4. Méthode Kling
 
-**Préfixe de style (à coller devant chaque prompt) :**
-`3D animated short, minimalist vinyl toy characters with glossy white spherical heads and simple black dot eyes, cinematic low-key lighting, cold desaturated blue-grey palette, deep blacks, rare saturated accents, shallow depth of field, soft volumetric light, Octane/Unreal render quality, vertical 9:16 --`
+**Réglages** : modèle Kling le plus récent disponible, mode **Professional** (qualité),
+format **9:16**, durée **5 s** (je recoupe à 2–5 s au montage), créativité/relevance ~0,5.
+Génère **2 à 3 variantes par plan** et garde la meilleure.
 
-| # | Prompt (après le préfixe) |
-|---|---|
-| 01 | close-up of a sleeping toy figure in a grey hoodie leaning on an airplane window at night, navy sleep mask pushed up on forehead, slow push-in |
-| 02 | symmetrical one-point perspective of a dark airplane aisle, only small floor lights glowing, rows of seats in silhouette |
-| 03 | rows of identical white spherical heads in airplane seats, all wearing navy sleep masks, perfectly still, dark cabin |
-| 04 | small toy girl in a mustard-yellow raincoat hood holding a grey plush rabbit, navy sleep mask over her eyes, seated next to the camera, dim blue light |
-| 05 | macro shot of a seatback screen glowing blue, text "LANDING IN 0:47", tiny plane icon frozen on a map |
-| 06 | view through an airplane window at night, black ocean waves just a few meters below the wing, moonlight reflections |
-| 07 | close-up of a ceiling speaker grille in an airplane cabin, flickering light, dust in the air |
-| 08 | airplane cabin ceiling light strips switching on one by one toward the camera, cold white light |
-| 09 | tall slender flight attendant toy figure with a matte black spherical head and a single glowing white horizontal slit instead of eyes, burgundy uniform, standing at the far end of the aisle |
-| 10 | flashlight beam sweeping across rows of masked passengers, beam visible in the haze |
-| 11 | low-angle POV, the black-headed flight attendant leaning over the camera, flashlight pointed into the lens, glowing slit |
-| 12 | extreme macro, white-gloved finger sliding under a navy sleep mask and lifting it, light flooding in |
-| 13 | airplane cabin shaking violently, overhead bins bursting open, motion blur |
-| 14 | yellow oxygen masks dropping from the ceiling, toy passengers waking up in panic |
-| 15 | cabin bathed in red emergency light, warning lights flashing |
-| 16 | close-up of the little girl in the yellow hood, perfectly calm amid chaos, mask still on |
-| 17 | macro of a small white mitten hand gently taking a bigger hand on an armrest, red emergency light |
-| 18 | the girl lifting her sleep mask, wide-open black eyes staring at the camera; then exterior: airplane diving into storm clouds at night |
+**Flux de travail (image → vidéo, pour la cohérence des personnages) :**
+1. **Kling AI Images** : génère les 3 fiches personnages + le décor (prompts R1–R4 ci-dessous).
+2. Pour chaque plan : génère l'**image de départ** dans Kling Images en ajoutant la fiche du
+   personnage comme **image de référence** (prompt « IMAGE »).
+3. **Image to Video** : mets cette image en *start frame*, colle le prompt « MOUVEMENT » et le
+   prompt négatif. Pour les plans à deux personnages (11, 12, 17, 19), si ton offre propose
+   **Elements / Multi-image reference**, mets-y les fiches des deux personnages.
+4. **Pas de texte dans les images** : Kling écrit mal. L'écran (plan 05), les sous-titres et les
+   étiquettes A/B, c'est moi qui les incruste au montage.
+5. Télécharge **sans filigrane** si ton offre le permet (sinon je recadre, mais c'est moins propre).
 
-Pour l'animation (image → vidéo) : 3–5 s par plan, mouvement de caméra lent, « subtle motion, no morphing, keep character design consistent ».
+**Bloc de style (à mettre au début de chaque prompt IMAGE et MOUVEMENT) :**
+```
+3D animated film still, minimalist vinyl toy characters with glossy white spherical heads, simple black dot eyes and line mouth, mitten hands, cinematic low-key lighting, cold desaturated blue-grey palette, deep blacks, rare saturated accents, shallow depth of field, soft volumetric haze, high-end 3D render, vertical 9:16.
+```
+
+**Prompt négatif (à chaque vidéo) :**
+```
+realistic humans, human skin, detailed faces, nose, ears, hair, extra limbs, extra fingers, morphing, face distortion, melting, flicker, text, letters, subtitles, watermark, logo text, bright colorful cartoon, low quality, blurry
+```
+
+### Fiches de référence (Kling Images, 1:1)
+- **R1 – Héros** : `character turnaround sheet, front, side and back view, vinyl toy figure with a glossy white spherical head, two black dot eyes, small line mouth, charcoal grey hoodie with white drawstrings, navy blue sleep mask with a small silver crescent moon emblem pushed up on the forehead, neutral grey background, studio lighting`
+- **R2 – Fillette** : `character turnaround sheet, small vinyl toy girl, glossy white spherical head, black dot eyes, tiny dot freckles, mustard-yellow raincoat with hood up, holding a grey plush rabbit, navy sleep mask with silver crescent moon emblem, neutral grey background, studio lighting`
+- **R3 – Hôtesse** : `character turnaround sheet, tall slender vinyl toy flight attendant, matte black spherical head with no face except one glowing cold-white horizontal slit where the eyes would be, burgundy uniform, silver neck scarf, white gloves, neutral grey background, studio lighting`
+- **R4 – Cabine** : `interior of a narrow single-aisle airplane cabin at night, navy blue seats with silver piping, cold LED ceiling strips, small aisle floor lights, blue seatback screens, empty, symmetrical one-point perspective`
+
+### Plans (IMAGE = image de départ · MOUVEMENT = Image to Video)
+
+| # | IMAGE | MOUVEMENT |
+|---|---|---|
+| 01 | close-up of the hero (ref R1) asleep against an airplane window at night, sleep mask pushed up on forehead, moonlight on his head | slow push-in toward his face, he breathes slowly, tiny head bob, clouds drift past the window |
+| 02 | symmetrical one-point perspective of the dark airplane aisle (ref R4), only small floor lights glowing, passengers in silhouette | very slow dolly forward down the aisle, total stillness, faint haze drifting |
+| 03 | rows of identical white spherical heads in airplane seats, all wearing navy sleep masks, perfectly still, dark cabin | slow lateral track along the rows, nobody moves at all |
+| 04 | the little girl (ref R2) seated next to the camera, sleep mask over her eyes, hugging her plush rabbit, dim blue light | slow pan from the empty seat to the girl, she stays perfectly still |
+| 05 | macro shot of a seatback screen glowing blue, blank screen with a simple map and a tiny plane icon, no text | slow push-in on the screen, soft glow flicker |
+| 06 | view through an oval airplane window at night, black ocean waves only a few meters below the wing, moonlight reflections | waves rushing past very fast below the wing, slight camera vibration |
+| 07 | close-up of a ceiling speaker grille in the dark cabin, a small light above it, dust in the air | the light flickers irregularly, dust particles drift, slow push-in |
+| 08 | long airplane cabin ceiling with dark LED strips, symmetrical | ceiling light strips switch on one after another toward the camera, cold white light |
+| 09 | the flight attendant (ref R3) standing at the far end of the aisle, glowing slit eyes, cabin lights on | she walks slowly toward the camera, smooth and calm, camera static |
+| 10 | flashlight beam in the haze over rows of masked passengers, the attendant's gloved hand holding the torch | the beam sweeps slowly from seat to seat, row by row |
+| 11 | low-angle POV from a seat, the flight attendant (ref R3) leaning over the camera, flashlight pointed toward the lens | she leans in closer slowly, the slit glows brighter, lens flare from the flashlight |
+| 12 | extreme macro of a white-gloved finger touching the edge of a navy sleep mask on a white spherical head | the finger slides under the mask and lifts it slowly, light floods in until the frame is white |
+| 13 | the airplane cabin with lights on, overhead bins closed, passengers masked | violent camera shake, overhead bins burst open, objects fall, motion blur |
+| 14 | yellow oxygen masks hanging from the cabin ceiling, toy passengers in their seats | oxygen masks drop and swing, passengers jolt awake and throw their arms up in panic |
+| 15 | the cabin bathed in red emergency light, warning lights on the ceiling | red lights pulse and flash, camera shakes slightly |
+| 16 | close-up of the little girl (ref R2), mask still on, perfectly calm, red emergency light behind her, blurred chaos around | everything shakes around her but she stays completely still, slow push-in |
+| 17 | macro of a small white mitten hand reaching for a bigger white mitten hand on an armrest, red emergency light | the small hand gently takes and holds the bigger hand, slight shaking |
+| 18 | close-up of the little girl (ref R2) lifting her sleep mask with one hand, revealing large round black eyes staring at the camera | she slowly lifts the mask and stares straight into the lens, the light dims to darkness |
+| 19 | wide shot from the aisle: the hero (ref R1) with his sleep mask over his eyes, the little girl beside him, the dark window next to them | slow push-in, tiny camera shake, the window glows faintly |
 
 ---
 
-## 5. Les étapes à suivre (toi ↔ moi)
+## 5. Étapes (toi ↔ moi)
 
 | Étape | Qui | Quoi |
 |---|---|---|
-| 1 | **Toi** | Valider le script (avec ou sans la fin à choix A/B) et les fiches personnages. |
-| 2 | **Toi** | Me dire avec quels outils tu fabriques les images (Blender ? Midjourney/Flux ? Kling/Runway/Veo/Sora ?). J'adapte les prompts au format exact de l'outil. |
-| 3 | **Toi** | Générer les 3 fiches personnages + 1 image du décor, me les envoyer : je vérifie la cohérence avec le skill. |
-| 4 | **Toi** | Générer les 18 plans (images puis animation 3–5 s, 9:16), nommés `plan01.mp4` … `plan18.mp4`, et me les envoyer. |
-| 5 | **Toi** | La voix : générer la voix d'homme en anglais (ex. ElevenLabs, voix grave et posée, stabilité ~40–50 %) ou l'enregistrer toi-même, exporter en WAV, me l'envoyer. |
-| 6 | **Moi** | Montage complet : calage des plans sur la voix, sous-titres 2–3 mots dans le style du skill, étiquettes A/B, nappe sonore, impacts, alarme, grésillement radio (je peux synthétiser les sons moi-même), étalonnage froid. |
-| 7 | **Moi** | Export 1080×1920, 30 fps, prêt pour TikTok, + une miniature. |
-| 8 | **Toi** | Retours → je corrige → publication. |
+| 1 | **Toi** | Générer R1–R4 dans Kling Images et me les envoyer → je vérifie la cohérence avec le style. |
+| 2 | **Toi** | Générer les 19 plans (image de départ → Image to Video, 5 s), nommés `plan01.mp4` … `plan19.mp4`. |
+| 3 | **Toi** | Voix d'homme en anglais, grave et posée (ex. ElevenLabs), à partir du script §1, en WAV. |
+| 4 | **Moi** | Montage calé sur la voix, sous-titres style skill, écran « LANDING IN 0:47 », étiquettes A/B, sound design, étalonnage froid. |
+| 5 | **Moi** | Export 1080×1920, 30 fps, prêt pour TikTok, + miniature. |
+| 6 | **Toi** | Retours → je corrige → publication. |
