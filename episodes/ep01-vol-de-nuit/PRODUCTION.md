@@ -47,7 +47,7 @@ Outil visuel : **Kling** (images + vidéos).
 | 06 | 0:16–0:19 | BUT OUTSIDE… / THE PLANE IS / SKIMMING THE OCEAN. | Hublot, vagues noires juste sous l'aile | Vent |
 | 07 | 0:19–0:23 | THE SPEAKERS CRACKLE: / WHATEVER HAPPENS… / DO NOT LOOK / OUT THE WINDOWS. | Haut-parleur au plafond, lumière qui grésille | Voix radio grésillante |
 | 08 | 0:23–0:25 | THE LIGHTS / COME ON. | Bandeaux de plafond qui s'allument un par un | Clac-clac-clac + boom |
-| 09 | 0:25–0:28 | A FLIGHT ATTENDANT / WALKS DOWN / THE AISLE. | L'hôtesse au fond de l'allée, fente lumineuse | Pas feutrés |
+| 09 | 0:25–0:28 | A FLIGHT ATTENDANT / WALKS DOWN / THE AISLE. | L'hôtesse au fond de l'allée, yeux lumineux | Pas feutrés |
 | 10 | 0:28–0:31 | FLASHLIGHT. / SHE CHECKS / EVERY FACE. | Faisceau qui balaie les masques | Clic de lampe |
 | 11 | 0:31–0:33 | SHE STOPS… / RIGHT NEXT / TO YOU. | Contre-plongée POV, hôtesse penchée, lampe dans l'objectif | Silence 0,5 s |
 | 12 | 0:33–0:38 | SHE LIFTS / YOUR MASK… / YOU SHOULD NEVER / HAVE WOKEN UP. | Macro doigt ganté qui soulève le masque → plein écran lumière | Chuchotement très proche |
@@ -65,13 +65,15 @@ Outil visuel : **Kling** (images + vidéos).
 
 - **Toi (héros)** : figurine vinyle, tête sphérique blanche brillante, yeux = deux points noirs,
   bouche = trait ; sweat à capuche gris anthracite à cordons blancs ; masque de sommeil bleu nuit
-  avec un croissant de lune argenté (logo NOCTÉA).
+  avec **deux** petits croissants de lune argentés (un par œil, logo NOCTÉA). ✅ Validé : `references/R1-heros.png`.
 - **La petite fille** : plus petite, ciré à capuche **jaune moutarde**, taches de rousseur en
-  points, peluche lapin gris, même masque.
-- **L'hôtesse** : grande et fine, tête sphérique **noire mate**, à la place des yeux une **fente
-  horizontale lumineuse blanc froid**, pas de bouche ; uniforme bordeaux, foulard argent, gants blancs.
+  points, peluche lapin gris, **même masque que le héros (deux croissants)**. ❌ v1 à refaire : visage
+  humain couleur peau dans un casque → elle doit avoir la même tête sphérique blanche que le héros.
+- **L'hôtesse** : grande et fine, tête sphérique **noire mate**, **deux yeux en amande lumineux blanc
+  froid** (regard sévère), pas de bouche visible ; calot, tailleur et jupe bordeaux, foulard argent,
+  gants blancs, jambes noires. ✅ Validé : `references/R3-hotesse.png`.
 - **Décor** : cabine d'avion monocouloir, sièges bleu nuit à liseré argent, bandeaux LED froids,
-  balisage au sol, écrans de siège bleus.
+  balisage au sol, écrans de siège bleus. ✅ Validé (version lumières allumées) : `references/R4-cabine.png`.
 
 ---
 
@@ -103,9 +105,9 @@ realistic humans, human skin, detailed faces, nose, ears, hair, extra limbs, ext
 ```
 
 ### Fiches de référence (Kling Images, 1:1)
-- **R1 – Héros** : `character turnaround sheet, front, side and back view, vinyl toy figure with a glossy white spherical head, two black dot eyes, small line mouth, charcoal grey hoodie with white drawstrings, navy blue sleep mask with a small silver crescent moon emblem pushed up on the forehead, neutral grey background, studio lighting`
-- **R2 – Fillette** : `character turnaround sheet, small vinyl toy girl, glossy white spherical head, black dot eyes, tiny dot freckles, mustard-yellow raincoat with hood up, holding a grey plush rabbit, navy sleep mask with silver crescent moon emblem, neutral grey background, studio lighting`
-- **R3 – Hôtesse** : `character turnaround sheet, tall slender vinyl toy flight attendant, matte black spherical head with no face except one glowing cold-white horizontal slit where the eyes would be, burgundy uniform, silver neck scarf, white gloves, neutral grey background, studio lighting`
+- **R1 – Héros** : `character turnaround sheet, front, side and back view, vinyl toy figure with a glossy white spherical head, two black dot eyes, small line mouth, charcoal grey hoodie with white drawstrings, navy blue sleep mask with two small silver crescent moons pushed up on the forehead, neutral grey background, studio lighting`
+- **R2 – Fillette (v2, avec R1 en image de référence)** : `character turnaround sheet, front, side and back view, small vinyl toy girl in exactly the same style as the reference figure: glossy white spherical head with no skin, two black dot eyes, tiny black dot freckles, small line mouth, no nose, no eyebrows, mitten hands, mustard-yellow raincoat with the hood up over her head, holding a grey plush rabbit, navy sleep mask with two small silver crescent moons pushed up on her forehead, neutral grey background, studio lighting` — négatif : `human face, skin tone, flesh, nose, eyebrows, helmet, visor, fingers`
+- **R3 – Hôtesse** : `character turnaround sheet, tall slender vinyl toy flight attendant, matte black spherical head with two glowing cold-white almond-shaped eyes and no mouth, burgundy uniform and garrison cap, silver neck scarf, white gloves, neutral grey background, studio lighting`
 - **R4 – Cabine** : `interior of a narrow single-aisle airplane cabin at night, navy blue seats with silver piping, cold LED ceiling strips, small aisle floor lights, blue seatback screens, empty, symmetrical one-point perspective`
 
 ### Plans (IMAGE = image de départ · MOUVEMENT = Image to Video)
@@ -120,9 +122,9 @@ realistic humans, human skin, detailed faces, nose, ears, hair, extra limbs, ext
 | 06 | view through an oval airplane window at night, black ocean waves only a few meters below the wing, moonlight reflections | waves rushing past very fast below the wing, slight camera vibration |
 | 07 | close-up of a ceiling speaker grille in the dark cabin, a small light above it, dust in the air | the light flickers irregularly, dust particles drift, slow push-in |
 | 08 | long airplane cabin ceiling with dark LED strips, symmetrical | ceiling light strips switch on one after another toward the camera, cold white light |
-| 09 | the flight attendant (ref R3) standing at the far end of the aisle, glowing slit eyes, cabin lights on | she walks slowly toward the camera, smooth and calm, camera static |
+| 09 | the flight attendant (ref R3) standing at the far end of the aisle, two glowing white almond eyes, cabin lights on | she walks slowly toward the camera, smooth and calm, camera static |
 | 10 | flashlight beam in the haze over rows of masked passengers, the attendant's gloved hand holding the torch | the beam sweeps slowly from seat to seat, row by row |
-| 11 | low-angle POV from a seat, the flight attendant (ref R3) leaning over the camera, flashlight pointed toward the lens | she leans in closer slowly, the slit glows brighter, lens flare from the flashlight |
+| 11 | low-angle POV from a seat, the flight attendant (ref R3) leaning over the camera, flashlight pointed toward the lens | she leans in closer slowly, her glowing eyes brighten, lens flare from the flashlight |
 | 12 | extreme macro of a white-gloved finger touching the edge of a navy sleep mask on a white spherical head | the finger slides under the mask and lifts it slowly, light floods in until the frame is white |
 | 13 | the airplane cabin with lights on, overhead bins closed, passengers masked | violent camera shake, overhead bins burst open, objects fall, motion blur |
 | 14 | yellow oxygen masks hanging from the cabin ceiling, toy passengers in their seats | oxygen masks drop and swing, passengers jolt awake and throw their arms up in panic |
