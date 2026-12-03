@@ -42,7 +42,7 @@ Outil visuel : **Kling** (images + vidéos).
 | 01 | 0:00–0:04 | IMAGINE YOU / FALL ASLEEP / ON A NIGHT / FLIGHT… | Gros plan héros endormi contre le hublot, travelling avant lent | Drone cabine + ronron réacteurs |
 | 02 | 0:04–0:07 | WHEN YOU / WAKE UP… / THE CABIN / IS DARK. | Allée symétrique, balisage au sol, cabine noire | Le ronron s'éteint d'un coup |
 | 03 | 0:07–0:09 | NO SOUND. / NO MOVEMENT. | Rangées de têtes blanches immobiles, toutes masquées | Silence + drone grave |
-| 04 | 0:09–0:13 | EVERYONE WEARS / A SLEEP MASK. / EVEN THE / LITTLE GIRL / NEXT TO YOU. | Panoramique → la fillette à capuche jaune, masque, peluche lapin | Tic d'horloge |
+| 04 | 0:09–0:13 | EVERYONE WEARS / A SLEEP MASK. / EVEN THE / LITTLE GIRL / NEXT TO YOU. | Panoramique → la fillette au ciré jaune, masque, peluche lapin | Tic d'horloge |
 | 05 | 0:13–0:16 | YOUR SCREEN SAYS: / LANDING IN / 47 MINUTES. | Macro écran de siège (texte « LANDING IN 0:47 » incrusté au montage) | Bip doux |
 | 06 | 0:16–0:19 | BUT OUTSIDE… / THE PLANE IS / SKIMMING THE OCEAN. | Hublot, vagues noires juste sous l'aile | Vent |
 | 07 | 0:19–0:23 | THE SPEAKERS CRACKLE: / WHATEVER HAPPENS… / DO NOT LOOK / OUT THE WINDOWS. | Haut-parleur au plafond, lumière qui grésille | Voix radio grésillante |
@@ -66,9 +66,9 @@ Outil visuel : **Kling** (images + vidéos).
 - **Toi (héros)** : figurine vinyle, tête sphérique blanche brillante, yeux = deux points noirs,
   bouche = trait ; sweat à capuche gris anthracite à cordons blancs ; masque de sommeil bleu nuit
   avec **deux** petits croissants de lune argentés (un par œil, logo NOCTÉA). ✅ Validé : `references/R1-heros.png`.
-- **La petite fille** : plus petite, ciré à capuche **jaune moutarde**, taches de rousseur en
-  points, peluche lapin gris, **même masque que le héros (deux croissants)**. ❌ v1 à refaire : visage
-  humain couleur peau dans un casque → elle doit avoir la même tête sphérique blanche que le héros.
+- **La petite fille** : plus petite, ciré **jaune moutarde**, taches de rousseur en
+  points, peluche lapin gris, **même masque que le héros (deux croissants)**. Capuche baissée, moufles blanches.
+  ✅ Validé : `references/R2-fillette.png` (plus petite que le héros à l'écran : préciser « small child, half the height of the hero »).
 - **L'hôtesse** : grande et fine, tête sphérique **noire mate**, **deux yeux en amande lumineux blanc
   froid** (regard sévère), pas de bouche visible ; calot, tailleur et jupe bordeaux, foulard argent,
   gants blancs, jambes noires. ✅ Validé : `references/R3-hotesse.png`.
@@ -106,7 +106,7 @@ realistic humans, human skin, detailed faces, nose, ears, hair, extra limbs, ext
 
 ### Fiches de référence (Kling Images, 1:1)
 - **R1 – Héros** : `character turnaround sheet, front, side and back view, vinyl toy figure with a glossy white spherical head, two black dot eyes, small line mouth, charcoal grey hoodie with white drawstrings, navy blue sleep mask with two small silver crescent moons pushed up on the forehead, neutral grey background, studio lighting`
-- **R2 – Fillette (v2, avec R1 en image de référence)** : `character turnaround sheet, front, side and back view, small vinyl toy girl in exactly the same style as the reference figure: glossy white spherical head with no skin, two black dot eyes, tiny black dot freckles, small line mouth, no nose, no eyebrows, mitten hands, mustard-yellow raincoat with the hood up over her head, holding a grey plush rabbit, navy sleep mask with two small silver crescent moons pushed up on her forehead, neutral grey background, studio lighting` — négatif : `human face, skin tone, flesh, nose, eyebrows, helmet, visor, fingers`
+- **R2 – Fillette (v2, avec R1 en image de référence)** : `character turnaround sheet, front, side and back view, small vinyl toy girl in exactly the same style as the reference figure: glossy white spherical head with no skin, two black dot eyes, tiny black dot freckles, small line mouth, no nose, no eyebrows, mitten hands, mustard-yellow raincoat, holding a grey plush rabbit, navy sleep mask with two small silver crescent moons pushed up on her forehead, neutral grey background, studio lighting` — négatif : `human face, skin tone, flesh, nose, eyebrows, helmet, visor, fingers`
 - **R3 – Hôtesse** : `character turnaround sheet, tall slender vinyl toy flight attendant, matte black spherical head with two glowing cold-white almond-shaped eyes and no mouth, burgundy uniform and garrison cap, silver neck scarf, white gloves, neutral grey background, studio lighting`
 - **R4 – Cabine** : `interior of a narrow single-aisle airplane cabin at night, navy blue seats with silver piping, cold LED ceiling strips, small aisle floor lights, blue seatback screens, empty, symmetrical one-point perspective`
 
