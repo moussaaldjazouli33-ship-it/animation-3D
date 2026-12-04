@@ -300,7 +300,7 @@ def label(letter, text, badge, badge_txt, pill_c, target, path):
 
 
 label("A", "HOLD THE DOOR", (245, 197, 24), (17, 17, 17), (300, 560), (175, 1120), os.path.join(WORK, "labelA.png"))
-label("B", "HIDE IN THE BATHROOM", (47, 123, 246), (255, 255, 255), (610, 330), (850, 820), os.path.join(WORK, "labelB.png"))
+label("B", "HIDE IN THE BATHROOM", (47, 123, 246), (255, 255, 255), (610, 330), (865, 1030), os.path.join(WORK, "labelB.png"))
 tA, tB = wt(18, 2), wt(18, 7)  # « Hold », « hide »
 
 # ---------------------------------------------------------------- son
@@ -449,7 +449,8 @@ add(boom(2.0, 55, 28), wt(14, 5), 0.6)
 # 15. bip rouge + verrou
 add(tone(880, 0.12, 20) + tone(660, 0.12, 20), red_t - 0.02, 0.10)
 add(tone(660, 0.18, 14), red_t + 0.16, 0.10)
-add(click(0.04) * 1.5 + np.concatenate([np.zeros(int(0.06 * SR)), knock()[: int(0.15 * SR)] * 0.6]), clicks_t - 0.05, 0.6)
+add(click(0.04) * 1.5, clicks_t - 0.05, 0.6)
+add(knock()[: int(0.15 * SR)] * 0.6, clicks_t + 0.01, 0.6)
 # 16. grincement de porte
 add(creak(1.7), L(16) + 0.05, 0.09)
 # 18. montée vers le choix, pops des étiquettes, puis le 3e coup
@@ -465,7 +466,7 @@ add(knock(), 59.2, 1.3); add(boom(0.8, 70, 35), 59.2, 0.5)
 mix = voice + wet + fx
 mix /= np.abs(mix).max() * 1.12
 wavfile.write(os.path.join(WORK, "mix.wav"), SR, (mix * 32767).astype(np.int16))
-run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(WORK, "mix.wav"), "-af", "loudnorm=I=-12.8:TP=-1.0:LRA=11", "-ar", str(SR),
+run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(WORK, "mix.wav"), "-af", "loudnorm=I=-11.8:TP=-1.0:LRA=11", "-ar", str(SR),
      os.path.join(WORK, "mix_norm.wav")])
 
 # ---------------------------------------------------------------- rendu final
