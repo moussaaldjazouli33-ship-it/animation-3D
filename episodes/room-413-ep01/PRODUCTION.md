@@ -149,8 +149,8 @@ Les 4 vidéos Kling (5 s) couvrent largement leurs plans (V1 4,9 s · V2 2,1 s �
 | I13 | ✅ | `plans/I13-telephone.png` |
 | I15 | ✅ | `plans/I15-serrure.png` : voyant bleu → rouge au montage |
 | V2 | ✅ départ | `plans/V2-depart.png` |
-| I08 | ❌ à refaire | masque de sommeil sur les yeux + nez |
-| I17 | ❌ à refaire | pouce levé (comique) |
+| I08 | ✅ (v2) | `plans/I08-fige.png` |
+| I17 | ❌ à refaire | v1 pouce levé, v2 enfant photoréaliste → ne jamais écrire child/kid/girl ; si échec : zoom dans le noir de V4 |
 | I18 | ❌ à refaire | décor noir moderne + salle de bain éclairée (`plans/I18-v1-secours.png` gardé en secours) |
 | V1 | ❌ à refaire | visage couleur peau avec nez, pas la tête noire de R5 ; carte avec texte |
 | V3 | ❌ à refaire | on ne voit pas le dessous d'une porte |
