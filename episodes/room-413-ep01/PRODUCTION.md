@@ -150,7 +150,7 @@ Les 4 vidéos Kling (5 s) couvrent largement leurs plans (V1 4,9 s · V2 2,1 s �
 | I15 | ✅ | `plans/I15-serrure.png` : voyant bleu → rouge au montage |
 | V2 | ✅ départ | `plans/V2-depart.png` |
 | I08 | ✅ (v2) | `plans/I08-fige.png` |
-| I17 | ❌ à refaire | v1 pouce levé, v2 enfant photoréaliste → ne jamais écrire child/kid/girl ; si échec : zoom dans le noir de V4 |
+| I17 | ✅ retouchée | `plans/I17-main.png` : pouce levé effacé (remplacé par le noir de l'entrebâillement) |
 | I18 | ✅ (v2) | `plans/I18-choix.png` : héros de dos, A = porte d'entrée (gauche), B = salle de bain (fond) |
 | V1 | ✅ départ (v2) | `plans/V1-depart.png` |
 | V3 | ✅ départ (v2) | `plans/V3-depart.png` : pas de porte visible, on joue les ombres qui envahissent la lumière |
