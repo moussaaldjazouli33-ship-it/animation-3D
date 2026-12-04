@@ -153,6 +153,7 @@ Les 4 vidéos Kling (5 s) couvrent largement leurs plans (V1 4,9 s · V2 2,1 s �
 | I17 | ✅ retouchée | `plans/I17-main.png` : pouce levé effacé (remplacé par le noir de l'entrebâillement) |
 | I18 | ✅ (v2) | `plans/I18-choix.png` : héros de dos, A = porte d'entrée (gauche), B = salle de bain (fond) |
 | V1 | ✅ départ (v2) | `plans/V1-depart.png` |
+| V1 | ✅ VIDÉO | `plans/V1-reception.mp4` : la carte glisse vers la caméra, tête immobile |
 | V3 | ✅ départ (v2) | `plans/V3-depart.png` : pas de porte visible, on joue les ombres qui envahissent la lumière |
 | V4 | ✅ départ (v2) | `plans/V4-depart.png` |
 | I03 | ✅ | `plans/I03-carte.png` |
