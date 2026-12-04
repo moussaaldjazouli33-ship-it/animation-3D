@@ -96,7 +96,7 @@ realistic humans, human skin, detailed faces, nose, ears, hair, extra limbs, ext
 | I13 | R1 | a small white vinyl toy figure with a perfectly round glossy white ball head, no skin, no hair, no sleep mask, charcoal grey hoodie, holding an old phone receiver to the side of his head in a dark hotel room, only lit by the red light of the phone, side view |
 | I15 | — | macro of an electronic hotel door card lock with a key card inserted, small round status light, dark wooden door, no text, no numbers |
 | I17 | — | dark gap of a slightly open bathroom door, pitch black inside, four small white mitten fingers of a tiny vinyl toy hand curled around the edge of the door at child height |
-| I18 | ✅ (v2) | `plans/I18-choix.png` : héros de dos, A = porte d'entrée (gauche), B = salle de bain (fond) |
+| I18 | R1 | seen from behind: a small white vinyl toy figure with a perfectly round glossy white ball head and a charcoal grey hoodie standing in the middle of a dark old hotel room with dark green wallpaper; on the left a heavy wooden entrance door with a bright line of yellow light under it; on the right a bathroom door slightly open on total darkness, bathroom lights off |
 
 ### Les 4 vidéos (image de départ → Image to Video)
 | Code | Réf. | IMAGE | MOUVEMENT |
@@ -151,7 +151,7 @@ Les 4 vidéos Kling (5 s) couvrent largement leurs plans (V1 4,9 s · V2 2,1 s �
 | V2 | ✅ départ | `plans/V2-depart.png` |
 | I08 | ✅ (v2) | `plans/I08-fige.png` |
 | I17 | ❌ à refaire | v1 pouce levé, v2 enfant photoréaliste → ne jamais écrire child/kid/girl ; si échec : zoom dans le noir de V4 |
-| I18 | ❌ à refaire | décor noir moderne + salle de bain éclairée (`plans/I18-v1-secours.png` gardé en secours) |
+| I18 | ✅ (v2) | `plans/I18-choix.png` : héros de dos, A = porte d'entrée (gauche), B = salle de bain (fond) |
 | V1 | ✅ départ (v2) | `plans/V1-depart.png` |
 | V3 | ✅ départ (v2) | `plans/V3-depart.png` : pas de porte visible, on joue les ombres qui envahissent la lumière |
 | V4 | ✅ départ (v2) | `plans/V4-depart.png` |
