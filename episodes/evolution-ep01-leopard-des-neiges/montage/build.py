@@ -25,7 +25,7 @@ idx = []; i = 0
 for l in lines: idx.append(i); i += len(l)
 def L(n): return words[idx[n - 1]][1]
 def wt(n, k): return words[idx[n - 1] + k][1]
-TOTAL = round(words[-1][2] + 0.95, 2)
+TOTAL = 60.0  # 1:00 pile (le gros plan final tient plus longtemps)
 
 # ---------- EDL : (fichier, début ligne, src_in, src_out) ----------
 EDL = [
