@@ -135,3 +135,24 @@ Texte vérifié par reconnaissance vocale (conforme au script) et aligné mot à
 | 09 | 0:23.1–0:28.0 | 18 | 0:53.4–1:00.0 |
 
 Les 4 vidéos Kling (5 s) couvrent largement leurs plans (V1 4,9 s · V2 2,1 s · V3 3,6 s · V4 2,1 s).
+
+## 6. Suivi des images (lot 1)
+
+| Code | Statut | Fichier / remarque |
+|---|---|---|
+| I01 | ✅ corrigée | `plans/I01-facade-corrige.png` : recadrée sous l'enseigne (lettres « RTLE » hors champ), texte de porte flouté |
+| I04 | ✅ | `plans/I04-couloir.png` |
+| I05 | ✅ tirée de R6 | `plans/I05-chambre-depuis-R6.png` : recadrage 9:16 de la fiche chambre (l'image I05 reçue était une chambre moderne, hors décor) |
+| I06 | ✅ | `plans/I06-lit.png` : silhouette + vapeur, très efficace |
+| I10 | ✅ | `plans/I10-photo.png` : style un peu différent, passé en sépia au montage |
+| I11 | ✅ | `plans/I11-judas.png` |
+| I13 | ✅ | `plans/I13-telephone.png` |
+| I15 | ✅ | `plans/I15-serrure.png` : voyant bleu → rouge au montage |
+| V2 | ✅ départ | `plans/V2-depart.png` |
+| I08 | ❌ à refaire | masque de sommeil sur les yeux + nez |
+| I17 | ❌ à refaire | pouce levé (comique) |
+| I18 | ❌ à refaire | décor noir moderne + salle de bain éclairée (`plans/I18-v1-secours.png` gardé en secours) |
+| V1 | ❌ à refaire | visage couleur peau avec nez, pas la tête noire de R5 ; carte avec texte |
+| V3 | ❌ à refaire | on ne voit pas le dessous d'une porte |
+| V4 | ❌ à refaire | personnage avec cheveux et visage humain |
+| I03, I07 | ⏳ pas encore reçues | |
