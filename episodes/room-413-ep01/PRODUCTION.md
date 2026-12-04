@@ -78,8 +78,8 @@ realistic humans, human skin, detailed faces, nose, ears, hair, extra limbs, ext
 
 ### Fiches de référence (1:1)
 - **R1 – Héros** : déjà validée (`../ep01-vol-de-nuit/references/R1-heros.png`). Le masque de sommeil n'apparaît pas dans cette histoire : ajoute `no sleep mask` dans les prompts.
-- **R5 – Réceptionniste** : `character turnaround sheet, front, side and back view, chunky vinyl toy hotel receptionist, simple rounded toy body, not a realistic woman, matte black spherical head with two glowing cold-white almond eyes and no mouth, dark bottle-green uniform with gold buttons, small gold name badge with no text, white gloves, neutral grey background, studio lighting`
-- **R6 – Chambre** : `old luxury hotel room at night, dark green wallpaper with faint pattern, made double bed with white sheets, brass bedside lamp with warm amber glow, vintage rotary phone on the nightstand, heavy wooden entrance door with an electronic card lock, bathroom door on the side, no people`
+- **R5 – Réceptionniste** ✅ validée (`references/R5-receptionniste.png`) : `character turnaround sheet, front, side and back view, chunky vinyl toy hotel receptionist, simple rounded toy body, not a realistic woman, matte black spherical head with two glowing cold-white almond eyes and no mouth, dark bottle-green uniform with gold buttons, small gold name badge with no text, white gloves, neutral grey background, studio lighting`
+- **R6 – Chambre** ✅ validée (`references/R6-chambre.png`) — la salle de bain est trop éclairée : ajouter `bathroom dark, lights off` dans les prompts qui la montrent : `old luxury hotel room at night, dark green wallpaper with faint pattern, made double bed with white sheets, brass bedside lamp with warm amber glow, vintage rotary phone on the nightstand, heavy wooden entrance door with an electronic card lock, bathroom door on the side, no people`
 
 ### Images fixes (9:16)
 | Code | Réf. | Prompt |
