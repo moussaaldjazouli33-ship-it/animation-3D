@@ -119,3 +119,39 @@ Règles apprises :
    - étiquettes A/B avec le B qui s'allume ;
    - sous-titres et son ;
    - couverture « SILVER HERON — PART 1 ».
+
+## 5. Version « tout en vidéo » (demandée) — 18 vidéos Kling
+
+Chaque plan devient une vidéo Kling. On génère d'abord l'image de départ (prompt IMAGE de la section 3 :
+J.. ou V..), puis Image to Video, 5 s, 720p, audio OFF, avec le prompt MOUVEMENT ci-dessous.
+Deux paires de plans très courts sont fusionnées : 10+11 et 16+17.
+**Coût : 18 × 125 = 2 250 crédits** (+ les images de départ).
+
+| Plan(s) | Image de départ | MOUVEMENT |
+|---|---|---|
+| 01 | J01 | rain falls on the wet tarmac, the warm light in the open airstair door flickers softly, very slow push-in toward the jet |
+| 02 | V1 | the jet glides slowly from left to right, clouds drift past, moonlight shimmers on the ocean |
+| 03 | J03 | slow dolly forward down the aisle toward the lone figure, he slowly turns his head toward the window, the other seats stay empty |
+| 04 | J04 | the captain tilts her head and smiles, gives a small wave with her white mitten glove, then turns back into the cockpit |
+| 05 | J05 | white breath vapor puffs slowly out from the figure's face, frost crystals grow on the hoodie, he shivers slightly |
+| 06 | V2 | white frost crystals creep and spread across the inside of the window from the edges to the center |
+| 07 | J07 | orange and red warning lights blink on the panel, the captain's head turns sharply, the whole cabin vibrates slightly |
+| 08 | J08 | the cabin tilts sharply, champagne glasses fly and shatter, red emergency lights flash, strong camera shake |
+| 09 | J09 | red alarm lights flash, the white mitten gloves pull hard on the yoke, ice spreads across the windshield, camera shakes |
+| 10–11 | J10 | the grey mitten hand pulls the black bag out from under the seat and unzips it, revealing a single folded parachute pack |
+| 12 | J12 | the black waves rush closer below the window, the plane tilts more, ice crackles on the glass |
+| 13 | J13 | the captain stands perfectly still in the doorway, slowly turns her head toward the bag, the red light pulses behind her |
+| 14 | J14 | the figure grips the bag tightly and looks from the exit door back to his seat, the red light pulses, the camera does not move |
+| 15 | J15 | the mitten hands snap the harness buckles shut and pull the straps tight |
+| 16–17 | J16b (ci-dessous) | the exit door bursts open outward, violent wind blasts into the cabin, the figure leans forward and jumps out into the black sky |
+| 18 | V4 | the jet slowly falls away and disappears into the clouds below, the camera stays still |
+| 19 | J19 | falling through the night, the grey mitten hand pulls the red handle, the cut cord comes loose and flutters away in the wind |
+| 20 | J20 | the blank paper note trembles in the wind, slow push-in, darkness around |
+
+**J16b (remplace J16 et V3)** — réf. R1 :
+`inside a private jet cabin in red emergency light, a small white vinyl toy figure with a perfectly round glossy white ball head, no skin, no hair, charcoal grey hoodie, wearing a black parachute harness, standing in front of the closed main exit door, one mitten hand on the big red handle, seen from behind`
+
+Au montage :
+- les étiquettes A/B (plan 14, caméra fixe) ;
+- le texte de la note (plan 20), écrit en surimpression façon écriture à la main au centre de l'écran ;
+- les cartons date et vol (plans 01–02).
