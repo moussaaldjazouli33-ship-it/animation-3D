@@ -155,7 +155,9 @@ Les 4 vidéos Kling (5 s) couvrent largement leurs plans (V1 4,9 s · V2 2,1 s �
 | V1 | ✅ départ (v2) | `plans/V1-depart.png` |
 | V1 | ✅ VIDÉO | `plans/V1-reception.mp4` : la carte glisse vers la caméra, tête immobile |
 | V3 | ✅ départ (v2) | `plans/V3-depart.png` : pas de porte visible, on joue les ombres qui envahissent la lumière |
+| V3 | ✅ VIDÉO | `plans/V3-ombres.mp4` : deux longues ombres de jambes entrent dans la lumière |
 | V4 | ✅ départ (v2) | `plans/V4-depart.png` |
+| V4 | ✅ VIDÉO | `plans/V4-salle-de-bain.mp4` : la porte s'ouvre lentement d'elle-même |
 | I03 | ✅ | `plans/I03-carte.png` |
 | I07 | ✅ recadrée | `plans/I07-porte.png` : recadrage sur le battant fermé (l'entrebâillement lumineux est hors champ) |
 | V2 | ✅ VIDÉO | `plans/V2-telephone.mp4` (vibration discrète → secousses ajoutées au montage sur les sonneries) |
