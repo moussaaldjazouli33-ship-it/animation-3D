@@ -96,7 +96,7 @@ realistic humans, human skin, detailed faces, nose, ears, hair, extra limbs, ext
 | I13 | R1 | a small white vinyl toy figure with a perfectly round glossy white ball head, no skin, no hair, no sleep mask, charcoal grey hoodie, holding an old phone receiver to the side of his head in a dark hotel room, only lit by the red light of the phone, side view |
 | I15 | — | macro of an electronic hotel door card lock with a key card inserted, small round status light, dark wooden door, no text, no numbers |
 | I17 | — | dark gap of a slightly open bathroom door, pitch black inside, four small white mitten fingers of a tiny vinyl toy hand curled around the edge of the door at child height |
-| I18 | R1 | wide shot of a dark hotel room: a small white vinyl toy figure with a perfectly round glossy white ball head, no skin, no hair, no sleep mask, charcoal grey hoodie, standing in the middle of the room; on the left the entrance door with a thin line of light under it; on the right the bathroom door slightly open on pitch black darkness |
+| I18 | ✅ (v2) | `plans/I18-choix.png` : héros de dos, A = porte d'entrée (gauche), B = salle de bain (fond) |
 
 ### Les 4 vidéos (image de départ → Image to Video)
 | Code | Réf. | IMAGE | MOUVEMENT |
@@ -152,7 +152,9 @@ Les 4 vidéos Kling (5 s) couvrent largement leurs plans (V1 4,9 s · V2 2,1 s �
 | I08 | ✅ (v2) | `plans/I08-fige.png` |
 | I17 | ❌ à refaire | v1 pouce levé, v2 enfant photoréaliste → ne jamais écrire child/kid/girl ; si échec : zoom dans le noir de V4 |
 | I18 | ❌ à refaire | décor noir moderne + salle de bain éclairée (`plans/I18-v1-secours.png` gardé en secours) |
-| V1 | ❌ à refaire | visage couleur peau avec nez, pas la tête noire de R5 ; carte avec texte |
-| V3 | ❌ à refaire | on ne voit pas le dessous d'une porte |
-| V4 | ❌ à refaire | personnage avec cheveux et visage humain |
-| I03, I07 | ⏳ pas encore reçues | |
+| V1 | ✅ départ (v2) | `plans/V1-depart.png` |
+| V3 | ✅ départ (v2) | `plans/V3-depart.png` : pas de porte visible, on joue les ombres qui envahissent la lumière |
+| V4 | ✅ départ (v2) | `plans/V4-depart.png` |
+| I03 | ✅ | `plans/I03-carte.png` |
+| I07 | ✅ recadrée | `plans/I07-porte.png` : recadrage sur le battant fermé (l'entrebâillement lumineux est hors champ) |
+| V2 | ✅ VIDÉO | `plans/V2-telephone.mp4` (vibration discrète → secousses ajoutées au montage sur les sonneries) |
